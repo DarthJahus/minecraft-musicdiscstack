@@ -9,7 +9,7 @@ import org.slf4j.LoggerFactory;
 
 @Mod(MusicDiscStack.MOD_ID)
 public class MusicDiscStack {
-	static final int MUSIC_DISC_MAX_STACK_SIZE = 16;
+	public static final int MUSIC_DISC_MAX_STACK_SIZE = 16;
 	public static final String MOD_ID = "musicdiscstack";
 	public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
 
